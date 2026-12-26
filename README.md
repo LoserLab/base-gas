@@ -1,5 +1,7 @@
 # base-gas
 
+> *Archived. This tool is no longer maintained, and the chain or packages it checks may have changed since its last update. Kept here for reference.*
+
 <p align="center">
   <img src="social/card.png" alt="base-gas" width="100%">
 </p>
